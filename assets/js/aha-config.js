@@ -1,6 +1,6 @@
 /* Site settings for the enquiry form.
-   Set WEBHOOK_URL to the Google Apps Script web app URL (ends with /exec) when the site goes live.
-   Left empty on purpose in the shared repository so the live sheet endpoint is not public. */
+   WEBHOOK_URL is the Google Apps Script web app (ends with /exec) that writes each enquiry
+   into the "SVU AHA Enquiries" Google Sheet. */
 window.AHA_CONFIG = {
-  WEBHOOK_URL: ''
+  WEBHOOK_URL: 'https://script.google.com/macros/s/AKfycbxnO6ULB9FrW1339ZgjETpAQOn6EkhzDoNC-fK_emKrVYdUDWZOuPa8ZRNMIGBT3ORptg/exec'
 };
