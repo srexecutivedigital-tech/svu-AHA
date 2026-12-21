@@ -342,3 +342,8 @@ table.ah-career td:first-child{font-weight:800;color:var(--brand-dd)}
 .ah-okmark .ah-ic{width:32px;height:32px}
 @media (max-width:980px){.ah-enq{grid-template-columns:1fr;gap:28px}}
 @media (max-width:560px){.ah-fgrid2{grid-template-columns:1fr}.ah-enq-card{padding:22px 18px}}
+.ah-fee-list{margin:14px 0 6px;display:grid;gap:8px}
+.ah-fee-list div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-top:1px dashed rgba(255,255,255,.22)}
+.ah-fee-list dt{color:#e9dccb;font-weight:700}
+.ah-fee-list dd{margin:0;color:#fff;font-weight:800;text-align:right}
+.ah-fee-note{font-size:14px;margin:10px 0 0!important}
