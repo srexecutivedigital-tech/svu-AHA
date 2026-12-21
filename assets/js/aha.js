@@ -43,6 +43,24 @@
     });
     input.addEventListener('input', apply);
     apply();
+
+    // Header links: index.html#programmes | #bachelors | #masters | #compare
+    function setLevel(lv) {
+      level = lv;
+      buttons.forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-level') === lv ? 'true' : 'false'); });
+      apply();
+    }
+    function fromHash() {
+      var h = window.location.hash;
+      var map = { '#bachelors': 'Bachelor', '#masters': 'Master', '#programmes': 'all' };
+      if (map[h]) {
+        setLevel(map[h]);
+        var target = document.getElementById('programmes');
+        if (target) { target.scrollIntoView(); }
+      }
+    }
+    window.addEventListener('hashchange', fromHash);
+    fromHash();
   }
 
   // Programme page: highlight current section in the sticky sub-nav

@@ -227,7 +227,7 @@ table.ah-career td:first-child{font-weight:800;color:var(--brand-dd)}
 .ah-site-f{background:var(--ink);color:#e9dccb;padding:56px 0 0;font-size:15.5px}
 .ah-site-f a{color:#e9dccb;text-decoration:none}
 .ah-site-f a:hover{color:#fff;text-decoration:underline}
-.ah-fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
+.ah-fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:36px}
 .ah-site-f h3{color:#fff;font-size:1rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
 .ah-site-f ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .ah-site-f img{height:54px;width:auto;margin-bottom:14px}
@@ -347,3 +347,5 @@ table.ah-career td:first-child{font-weight:800;color:var(--brand-dd)}
 .ah-fee-list dt{color:#e9dccb;font-weight:700}
 .ah-fee-list dd{margin:0;color:#fff;font-weight:800;text-align:right}
 .ah-fee-note{font-size:14px;margin:10px 0 0!important}
+.ah-tb-r span{color:#f4e8d6;font-weight:700}
+.ah-site-f p{margin:0 0 12px;max-width:42ch}
