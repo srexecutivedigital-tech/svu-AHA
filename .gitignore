@@ -1,0 +1,5 @@
+# local / OS files
+Thumbs.db
+.DS_Store
+*.local.js
+_test*.html
