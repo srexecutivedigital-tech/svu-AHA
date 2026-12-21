@@ -63,6 +63,24 @@
     fromHash();
   }
 
+  // Go-to-top button: appears after scrolling down, returns to the top of the page in one click
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    var shown = false;
+    var update = function () {
+      var show = (window.pageYOffset || document.documentElement.scrollTop || 0) > 400;
+      if (show !== shown) { shown = show; toTop.classList.toggle('ah-show', show); }
+    };
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+    toTop.addEventListener('click', function () {
+      var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: still ? 'auto' : 'smooth' });
+      var logo = document.querySelector('.ah-logo');          // keep keyboard focus at the top, not on the hidden button
+      if (logo) { logo.focus({ preventScroll: true }); }
+    });
+  }
+
   // Programme page: highlight current section in the sticky sub-nav
   var links = Array.prototype.slice.call(document.querySelectorAll('.ah-subnav a'));
   if (links.length && 'IntersectionObserver' in window) {

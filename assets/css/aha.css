@@ -1,5 +1,5 @@
 /* SVU x Apollo Healthcare Academy - programme pages
-   Brand tokens taken from svu.ah-edu.ah-in: coral #DD584C, cream #F8EBD5, Nunito.
+   Brand tokens taken from svu.edu.in: coral #DD584C, cream #F8EBD5, Nunito.
    Every class is prefixed "ah-" so it cannot clash with Bootstrap or other site CSS. */
 
 :root{
@@ -35,7 +35,7 @@ body.ah-aha{margin:0;font-family:'Nunito',system-ui,-apple-system,'Segoe UI',Rob
 :focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
 .ah-ic{width:1.1em;height:1.1em;flex:none;vertical-align:-.15em}
 
-/* ---------- top bar + header (mirrors svu.ah-edu.ah-in) ---------- */
+/* ---------- top bar + header (mirrors svu.edu.in) ---------- */
 .ah-topbar{background:var(--ink);color:#f4e8d6;font-size:14px}
 .ah-topbar .ah-wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:7px;padding-bottom:7px}
 .ah-topbar a{color:#f4e8d6;text-decoration:none;margin-right:18px}
@@ -223,7 +223,7 @@ table.ah-career td:first-child{font-weight:800;color:var(--brand-dd)}
 .ah-cl a{font-weight:700;text-decoration:none}
 .ah-cl a:hover{text-decoration:underline}
 
-/* footer (mirrors svu.ah-edu.ah-in) */
+/* footer (mirrors svu.edu.in) */
 .ah-site-f{background:var(--ink);color:#e9dccb;padding:56px 0 0;font-size:15.5px}
 .ah-site-f a{color:#e9dccb;text-decoration:none}
 .ah-site-f a:hover{color:#fff;text-decoration:underline}
@@ -236,6 +236,16 @@ table.ah-career td:first-child{font-weight:800;color:var(--brand-dd)}
 
 .ah-fab{position:fixed;right:18px;bottom:18px;z-index:120;background:var(--brand-d);color:#fff!important;text-decoration:none;font-weight:800;border-radius:999px;padding:13px 22px;box-shadow:0 8px 24px rgba(42,26,23,.3);display:inline-flex;gap:.5em;align-items:center}
 .ah-fab:hover{background:var(--brand-dd)}
+
+/* ---------- go to top (bottom-left, level with the Enquire Now button) ---------- */
+.ah-totop{position:fixed;left:18px;bottom:18px;z-index:120;width:56px;height:56px;padding:0;border:0;border-radius:15px;background:#FFC72C;box-shadow:0 8px 24px rgba(42,26,23,.3);display:grid;place-items:center;cursor:pointer;overflow:hidden;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s,background .15s}
+.ah-totop.ah-show{opacity:1;visibility:visible;transform:none}
+.ah-totop::before,.ah-totop::after{content:"";position:absolute;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:#E5A400}
+.ah-totop::before{left:-6px}
+.ah-totop::after{right:-6px}
+.ah-totop-c{position:relative;z-index:1;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#12304F;color:#FFC72C}
+.ah-totop:hover{background:#FFD24D}
+.ah-totop:focus-visible{outline:3px solid #12304F;outline-offset:3px}
 
 /* ---------- listing page ---------- */
 .ah-banner{background:#fff;line-height:0}
@@ -306,7 +316,7 @@ table.ah-career td:first-child{font-weight:800;color:var(--brand-dd)}
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 @media print{
-  .ah-topbar,.ah-site-h,.ah-subnav,.ah-fab,.ah-cta-band,.ah-site-f{display:none!important}
+  .ah-topbar,.ah-site-h,.ah-subnav,.ah-fab,.ah-totop,.ah-cta-band,.ah-site-f{display:none!important}
   .ah-hero,.ah-sec.ah-alt{background:#fff}
 }
 
@@ -325,6 +335,9 @@ table.ah-career td:first-child{font-weight:800;color:var(--brand-dd)}
 .ah-field input[type=text],.ah-field input[type=email],.ah-field input[type=tel],.ah-field select{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:8px;padding:11px 14px;min-height:48px}
 .ah-field input:focus,.ah-field select:focus{border-color:var(--brand);outline:0;box-shadow:0 0 0 3px rgba(221,88,76,.2)}
 .ah-field input[readonly],.ah-field input:disabled{background:var(--cream-2);color:var(--muted)}
+.ah-field textarea{display:block;width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:8px;padding:11px 14px;min-height:96px;resize:vertical}
+.ah-field textarea:focus{border-color:var(--brand);outline:0;box-shadow:0 0 0 3px rgba(221,88,76,.2)}
+.ah-opt{color:var(--muted);font-weight:600;font-size:13.5px}
 .ah-pfx{display:flex;align-items:stretch}
 .ah-pfx span{display:grid;place-items:center;padding:0 12px;background:var(--cream);border:2px solid var(--line);border-right:0;border-radius:8px 0 0 8px;font-weight:800}
 .ah-pfx input{border-radius:0 8px 8px 0!important}

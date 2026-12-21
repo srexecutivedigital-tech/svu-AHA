@@ -11,7 +11,7 @@
   var f = {
     name: $('f-name'), mobile: $('f-mobile'), email: $('f-email'), same: $('f-same'), whatsapp: $('f-whatsapp'),
     state: $('f-state'), level: $('f-level'), course: $('f-course'),
-    nationality: $('f-nationality'), consent: $('f-consent'), slug: $('f-slug')
+    nationality: $('f-nationality'), message: $('f-message'), consent: $('f-consent'), slug: $('f-slug')
   };
   var status = $('formStatus'), submit = $('enqSubmit'), ok = $('enqOk');
 
@@ -100,9 +100,9 @@
     }
 
     var body = new URLSearchParams();
-    ['name', 'mobile', 'email', 'whatsapp', 'state', 'level', 'course', 'nationality'].forEach(function (k) {
+    ['name', 'mobile', 'email', 'whatsapp', 'state', 'level', 'course', 'nationality', 'message'].forEach(function (k) {
       var key = k === 'name' ? 'student_name' : k;
-      body.append(key, (f[k].value || '').trim());
+      body.append(key, (f[k] ? f[k].value : '').trim().slice(0, 500));
     });
     body.set('whatsapp', f.same.checked ? f.mobile.value : f.whatsapp.value);
     body.append('whatsapp_same', f.same.checked ? 'Yes' : 'No');
