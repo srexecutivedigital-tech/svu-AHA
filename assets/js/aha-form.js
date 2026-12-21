@@ -94,7 +94,7 @@
     var last = Number(sessionStorage.getItem('ahaLastSubmit') || 0);
     if (Date.now() - last < 30000) { showStatus('Your enquiry was just submitted. Please wait a moment before sending another.'); return; }
     if (!/^https:\/\/script\.google(usercontent)?\.com\//.test(WEBHOOK_URL)) {
-      showStatus('This form is not connected yet. Please contact the admissions team directly on +91-7248500071.');
+      showStatus('This form is not connected yet. Please contact the admissions team directly on +91 87124 09851.');
       if (window.console) { console.error('AHA form: set WEBHOOK_URL in assets/js/aha-config.js'); }
       return;
     }
@@ -127,7 +127,7 @@
       })
       .catch(function () {
         clearTimeout(timer);
-        showStatus('We could not send your enquiry. Please check your connection and try again, or call +91-7248500071.');
+        showStatus('We could not send your enquiry. Please check your connection and try again, or call +91 87124 09851.');
         submit.disabled = false; submit.innerHTML = label;
       });
   });

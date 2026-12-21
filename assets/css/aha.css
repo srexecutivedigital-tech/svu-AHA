@@ -238,6 +238,8 @@ table.ah-career td:first-child{font-weight:800;color:var(--brand-dd)}
 .ah-fab:hover{background:var(--brand-dd)}
 
 /* ---------- listing page ---------- */
+.ah-banner{background:#fff;line-height:0}
+.ah-banner img{display:block;width:100%;max-width:1600px;height:auto;margin:0 auto}
 .ah-list-hero{background:var(--cream);padding:34px 0 54px;position:relative;overflow:hidden}
 .ah-list-hero::before{content:"";position:absolute;right:-120px;top:-150px;width:480px;height:480px;border-radius:50%;background:var(--brand);opacity:.13}
 .ah-list-hero .ah-wrap{position:relative;z-index:1}
