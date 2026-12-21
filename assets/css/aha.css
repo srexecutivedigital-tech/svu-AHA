@@ -238,14 +238,11 @@ table.ah-career td:first-child{font-weight:800;color:var(--brand-dd)}
 .ah-fab:hover{background:var(--brand-dd)}
 
 /* ---------- go to top (bottom-left, level with the Enquire Now button) ---------- */
-.ah-totop{position:fixed;left:18px;bottom:18px;z-index:120;width:56px;height:56px;padding:0;border:0;border-radius:15px;background:#FFC72C;box-shadow:0 8px 24px rgba(42,26,23,.3);display:grid;place-items:center;cursor:pointer;overflow:hidden;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s,background .15s}
+.ah-totop{position:fixed;left:18px;bottom:18px;z-index:120;width:52px;height:52px;padding:0;border:0;border-radius:50%;background:var(--brand-d);color:#fff;box-shadow:0 8px 24px rgba(42,26,23,.3);display:grid;place-items:center;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .2s,transform .2s,visibility .2s,background .15s}
 .ah-totop.ah-show{opacity:1;visibility:visible;transform:none}
-.ah-totop::before,.ah-totop::after{content:"";position:absolute;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:#E5A400}
-.ah-totop::before{left:-6px}
-.ah-totop::after{right:-6px}
-.ah-totop-c{position:relative;z-index:1;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#12304F;color:#FFC72C}
-.ah-totop:hover{background:#FFD24D}
-.ah-totop:focus-visible{outline:3px solid #12304F;outline-offset:3px}
+.ah-totop-c{display:grid;place-items:center;line-height:0}
+.ah-totop:hover{background:var(--brand-dd)}
+.ah-totop:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 
 /* ---------- listing page ---------- */
 .ah-banner{background:#fff;line-height:0}
